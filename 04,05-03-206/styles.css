@@ -1,0 +1,147 @@
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Sticky Header */
+#header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  color: white;
+  z-index: 1000;
+}
+
+#header-img {
+  height: 50px;
+}
+
+#nav-bar {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Space under fixed header */
+body {
+  padding-top: 80px;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f2f2f2;
+}
+
+/* Form */
+#form-section {
+  text-align: center;
+  padding: 30px;
+  background: #fff;
+}
+
+#form input[type="email"] {
+  padding: 10px;
+  width: 250px;
+  margin-right: 10px;
+}
+
+#form input[type="submit"] {
+  padding: 10px 20px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#form input[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* Features */
+#features {
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+
+.feature-list {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.feature {
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+}
+
+/* Video */
+#how-it-works {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Pricing */
+#pricing {
+  background: #eee;
+  padding: 50px 20px;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.price-box {
+  background: white;
+  border: 1px solid #ccc;
+  width: 200px;
+  text-align: center;
+  padding: 20px;
+  margin: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+}
+
+/* Media Query */
+@media (max-width: 768px) {
+  #nav-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .feature-list,
+  .pricing-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #form input[type="email"] {
+    width: 100%;
+    max-wid
